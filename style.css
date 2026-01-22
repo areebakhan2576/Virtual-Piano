@@ -1,0 +1,136 @@
+body{
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: linear-gradient(to left, grey , white);
+    background: url(./image.1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 1px solid;
+}
+
+h1{
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 100px auto;
+    padding-bottom: 60px;
+    letter-spacing:1.5px;
+    text-shadow: 2px 25px 10px rgb(135, 128, 128);
+    font-size: 3em;
+}
+
+.container{
+    display: flex;
+    align-items: flex-end;
+    width: 730px;
+    height:300px;
+    border: 2px solid;
+    padding:0px 60px 0 120px;
+    margin: 100px auto;
+    background-color: black;
+    border-radius: 20px;
+    box-shadow: 1px 10px 10px 1px rgb(161, 158, 158);
+}
+
+.piano{
+    display: flex;
+    position: relative;
+    padding-bottom:20px;
+    overflow:hidden;
+}
+
+.key{
+    width: 75px ;
+    height: 200px;
+    border: 1px solid;
+    border-radius: 5px;
+    box-sizing: border-box;
+    box-shadow: 1px 7px rgb(188, 183, 183);
+    cursor: pointer;
+    transition: background-color 0.2s, tranform 0.2s;
+}
+
+.key.white{
+    background-color:#fff;
+    z-index:1 ;
+}
+
+.key.black{
+    background-color: black;
+    width: 40px;
+    height: 120px;
+    position:absolute;
+    top: 0;
+    margin-left: -10px;
+    z-index: 2;
+}
+
+.key.black:nth-child(2){
+    left: 65px;
+}
+
+ .key.black:nth-child(4){
+    left: 145px;
+}
+
+.key.black:nth-child(7){
+    left: 290px;
+}
+
+.key.black:nth-child(9){
+    left: 370px;
+}
+
+.key.black:nth-child(11){
+    left:445px;
+}
+.key.black:nth-child(15){
+    left:588px;
+}
+
+.key:active{
+    background-color: #aaa;
+    transform: scale(0.95);
+}
+
+
+@media screen and (max-width: 400px) {
+
+    h1 {
+        font-size: 1.5em;
+        margin: 30px auto 20px auto;
+        text-shadow: 1px 5px 5px rgb(135, 128, 128);
+    }
+
+    .container {
+        width: 100%;      
+        height: 180px;    
+        padding: 0 10px;  
+        margin: 50px auto; 
+        border-radius: 10px;
+    }
+
+    .piano {
+        height: 100%;     
+        padding-bottom: 10px;
+    }
+
+    .key.white {
+        width: 20%;      
+        height: 100%;
+    }
+
+    .key.black {
+        width: 12%;       
+        height: 60%;
+    }
+
+    
+    .key.black:nth-child(2)  { left: 22px; }
+    .key.black:nth-child(4)  { left: 52px; }
+    .key.black:nth-child(7)  { left: 110px; }
+    .key.black:nth-child(9)  { left: 140px; }
+    .key.black:nth-child(11) { left: 170px; }
+    .key.black:nth-child(15) { left: 210px; }
+}
